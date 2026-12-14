@@ -26,8 +26,7 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
-/src/pytest_custom_timeout/version.py
-
+version.py
 
 # PyInstaller
 #  Usually these files are written by a python script from a template
@@ -76,4 +75,3 @@ target/
 
 # pyenv
 .python-version
-
